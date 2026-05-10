@@ -58,3 +58,13 @@ Esta práctica es útil antes de hacer push al remoto, cuando aún es posible re
 - Rama estadisticas: resumen por grupo de edad agregado.
 
 ## Historial final del proyecto
+
+* 1dc8f70 docs: documentar correccion de historial en README
+* 04998a5 docs: agregar resultado clave del EDA en README
+* 7d1b9c8 docs: registrar historial de fase 1 en README
+* 6103d0e feat: analisis exploratorio con tres visualizaciones
+* 385128f feat: limpieza de valores invalidos y duplicados
+* cc6e475 feat: inspeccion inicial del dataset
+* 39fd04b feat: cargar dataset cardiovascular desde UCI
+* 5e7e544 chore: agregar notebook principal del pipeline
+* cf13dbd chore: inicializar estructura del proyecto
