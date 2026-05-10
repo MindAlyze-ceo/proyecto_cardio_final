@@ -41,3 +41,6 @@ cc6e475 feat: inspeccion inicial del dataset
 5e7e544 chore: agregar notebook principal del pipeline
 cf13dbd chore: inicializar estructura del proyecto
 
+
+## Resultado clave
+El 45.9% de los pacientes del dataset presenta enfermedad cardíaca.
