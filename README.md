@@ -57,3 +57,4 @@ Esta práctica es útil antes de hacer push al remoto, cuando aún es posible re
 - Rama visualizaciones: boxplot de colesterol agregado.
 - Rama estadisticas: resumen por grupo de edad agregado.
 
+## Historial final del proyecto
